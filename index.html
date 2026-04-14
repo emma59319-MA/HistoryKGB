@@ -1,195 +1,146 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>大雅與小雅：首席經理人的管理二重奏</title>
+    <title>投資風險評估報告 - 永達保經 王金菊首席經理</title>
     <style>
         :root {
-            --glass-white: rgba(255, 255, 255, 0.35);
-            --glass-border: rgba(255, 255, 255, 0.25);
-            --royal-gold: #b39359;
-            --deep-blue: #003366;
-            --apple-blue: #0071e3;
-            --text-main: #1d1d1f;
+            --danger-color: #d9534f;
+            --warning-color: #f0ad4e;
+            --primary-color: #2c3e50;
+            --bg-color: #f4f7f6;
         }
-
         body {
-            margin: 0;
-            font-family: -apple-system, "SF Pro Display", "PingFang TC", sans-serif;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            color: var(--text-main);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            padding: 40px 20px;
-        }
-
-        .glass-panel {
-            max-width: 1000px;
-            width: 100%;
-            background: var(--glass-white);
-            backdrop-filter: blur(25px);
-            -webkit-backdrop-filter: blur(25px);
-            border: 1px solid var(--glass-border);
-            border-radius: 40px;
-            padding: 50px;
-            box-shadow: 0 40px 80px rgba(0,0,0,0.1);
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 6px 18px;
-            background: var(--apple-blue);
-            color: white;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        h1 {
-            font-size: 2.8rem;
-            margin: 0;
-            letter-spacing: -0.03em;
-            background: linear-gradient(90deg, #1d1d1f, #555);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .intro-quote {
-            font-size: 1.25rem;
-            color: #555;
-            margin-top: 15px;
-            font-style: italic;
-        }
-
-        .comparison-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-        }
-
-        .ya-card {
-            background: rgba(255, 255, 255, 0.5);
-            border-radius: 30px;
-            padding: 35px;
-            border: 1px solid rgba(255, 255, 255, 0.4);
-            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-        }
-
-        .ya-card:hover {
-            transform: scale(1.02);
-            background: rgba(255, 255, 255, 0.7);
-        }
-
-        .ya-card h2 {
-            font-size: 2rem;
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .daya { color: var(--deep-blue); border-top: 8px solid var(--deep-blue); }
-        .xiaoya { color: var(--royal-gold); border-top: 8px solid var(--royal-gold); }
-
-        .key-concept {
-            font-weight: 700;
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        ul {
-            list-style: none;
-            padding: 0;
-            text-align: left;
-        }
-
-        li {
-            margin-bottom: 15px;
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
             line-height: 1.6;
-            font-size: 1.05rem;
-            position: relative;
-            padding-left: 25px;
+            color: #333;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
         }
-
-        li::before {
-            content: "◈";
-            position: absolute;
-            left: 0;
-            opacity: 0.6;
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
         }
-
-        .manager-note {
-            grid-column: 1 / -1;
-            background: rgba(29, 29, 31, 0.05);
-            padding: 30px;
-            border-radius: 25px;
-            margin-top: 30px;
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        h1 { color: var(--danger-color); font-size: 24px; margin: 0; }
+        h2 { color: var(--primary-color); border-left: 5px solid var(--primary-color); padding-left: 10px; font-size: 20px; margin-top: 30px; }
+        .data-box {
+            background: #fff9f9;
+            border: 1px solid #ffcece;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .highlight { color: var(--danger-color); font-weight: bold; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
             text-align: center;
         }
-
-        .manager-note h3 { margin-top: 0; }
-
+        table th { background-color: #f8f9fa; }
+        .alert {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ffeeba;
+            font-weight: bold;
+        }
         footer {
-            margin-top: 50px;
+            margin-top: 40px;
             text-align: center;
-            font-size: 0.9rem;
-            color: #888;
-        }
-
-        @media (max-width: 768px) {
-            .comparison-container { grid-template-columns: 1fr; }
-            .glass-panel { padding: 30px; }
+            font-size: 0.9em;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
         }
     </style>
 </head>
 <body>
 
-<div class="glass-panel">
+<div class="container">
     <header>
-        <div class="badge">永達保經 首席經理 王金菊</div>
-        <h1>二雅管理學：大雅格局 × 小雅情懷</h1>
-        <p class="intro-quote">「雅者，正也。於大見格局，於小見深度。」</p>
+        <h1>⚠ 投資風險預警：異常獲利表現分析</h1>
+        <p>分析日期：2026年4月14日 | 評估人：首席經理 王金菊</p>
     </header>
 
-    <div class="comparison-container">
-        <div class="ya-card daya">
-            <h2>大雅 (Dà Yǎ)</h2>
-            <span class="key-concept">【管理隱喻：制度、願景、公劉之志】</span>
-            <ul>
-                <li><strong>對應格局：</strong> 國之基石。側重於朝會祭祀、開拓疆土，建立不朽的開國制度。</li>
-                <li><strong>對應白板：</strong> 這是「劉」的力量。果斷裁撤平庸（三不教），確立「先行義後絀恥」的高端格調。</li>
-                <li><strong>團隊功能：</strong> 提供長期「希望」。讓夥伴知道我們在做什麼樣的偉大事業，建立品牌護城河。</li>
-            </ul>
-        </div>
-
-        <div class="ya-card xiaoya">
-            <h2>小雅 (Xiǎo Yǎ)</h2>
-            <span class="key-concept">【管理隱喻：情感、專業、鹿鳴宴饗】</span>
-            <ul>
-                <li><strong>對應格局：</strong> 家之溫潤。側重於朋友聚會、工作抒懷，在細膩的交流中凝聚人心。</li>
-                <li><strong>對應白板：</strong> 這是「留」的藝術。解決「煎熬」感，透過精緻的服務與互動，讓人才自愛而重名譽。</li>
-                <li><strong>團隊功能：</strong> 磨礪專業細節。在日常的「小雅」氛圍中，把辛苦轉化為彼此扶持的動力。</li>
-            </ul>
-        </div>
-
-        <div class="manager-note">
-            <h3>💡 首席經理人的統合智慧</h3>
-            <p><strong>無大雅，則團隊不尊；無小雅，則團隊不親。</strong></p>
-            <p>在保經高端市場，我們以「大雅」的嚴謹法治守護客戶資產，以「小雅」的優雅服務留住一生信任。這就是拒絕平庸、追求卓越的專業正道。</p>
-        </div>
+    <div class="alert">
+        經過專業風險精算與市場行為比對，此案例存在高度「詐騙與資金盤」特徵，請務必提高警覺。
     </div>
 
+    <h2>一、 觀摩帳號數據彙整 (3006332)</h2>
+    <div class="data-box">
+        <p><strong>啟動資金：</strong> 3,000 USDT (2026/02/09 啟動)</p>
+        <p><strong>累積提領：</strong> 3,029.28 USDT</p>
+        <p><strong>總報酬率：</strong> <span class="highlight">100.97%</span> (僅歷時約兩個月)</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>結算月份</th>
+                <th>提領金額 (USDT)</th>
+                <th>單月獲利比率</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>4月份 (至4/12)</td>
+                <td>391.43</td>
+                <td>13.04%</td>
+            </tr>
+            <tr>
+                <td>3月份累積</td>
+                <td>1,134.32</td>
+                <td>37.81%</td>
+            </tr>
+            <tr>
+                <td>2月份累積</td>
+                <td>1,503.53</td>
+                <td>50.11%</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>二、 核心風險疑點分析</h2>
+    
+    <h3>1. 報酬率極度不符合常理</h3>
+    <p>單月獲利高達 50%，年化報酬率將超過 600%。在全球正規金融體系中，如此「穩定且超高」的獲利模式並不存在，這是不合邏輯的財務表現。</p>
+
+    <h3>2. 「虛假觀摩」與「後台操控」</h3>
+    <p>詐騙集團常利用自建的交易平台（假 MT4/MT5）修改數據。觀摩帳號看到的數字可能只是工程師輸入的代碼，並非真實市場交易結果。</p>
+
+    <h3>3. 加密貨幣（USDT）的追蹤困境</h3>
+    <p>USDT 具備去中心化與匿名性，一旦資金轉入詐騙錢包，法律追回的難度極高，這是目前資金盤最常用的收割工具。</p>
+
+    <h3>4. 群組情緒操弄</h3>
+    <p>大量使用 🥳 (Celebrate) 等符號進行造勢，是典型的「情緒誘導」，目的在於讓人喪失對風險的理智判斷，誘導更多本金投入。</p>
+
+    <h2>三、 專業應對建議</h2>
+    <ul>
+        <li><span class="highlight">停止投入：</span> 絕不再加碼任何資金。</li>
+        <li><span class="highlight">全額出金測試：</span> 立即嘗試提領全部餘額。若對方要求繳納「稅金」或「保證金」才可提領，即為確定詐騙。</li>
+        <li><span class="highlight">證據保全：</span> 截圖所有對話與入金紀錄。</li>
+    </ul>
+
     <footer>
-        <p>© 2026 王金菊首席經理人資產傳承研究室</p>
+        <p>※ 本報告僅供專業風險參考，請審慎評估個人資產安全 ※</p>
+        <p><strong>專業服務 | 資訊透明 | 財富把關</strong></p>
     </footer>
 </div>
 
